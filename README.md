@@ -20,4 +20,4 @@ Hosted a static website using Amazon S3.
 
 ## Architecture Diagram
 
-![AWS Architecture](aws-architecture.jpg)
+![AWS Architecture](s3-static-website.jpg)
