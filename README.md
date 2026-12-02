@@ -17,3 +17,7 @@ Hosted a static website using Amazon S3.
 ## Technologies
 - HTML
 - Amazon S3
+
+## Architecture Diagram
+
+![AWS Architecture](aws-architecture.jpg)
